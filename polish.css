@@ -97,3 +97,26 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #f0
   z-index:105;
  }
 }
+
+.editorial-book__map {
+  margin-top: 24px;
+}
+
+.editorial-book__map iframe {
+  display: block;
+  width: 100%;
+  height: clamp(240px, 28vw, 300px);
+  box-sizing: border-box;
+  border: 1px solid rgba(247, 240, 232, .22);
+  background: #eee3d8;
+}
+
+.editorial-book__map a {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 6px 0;
+  color: #e2ae8d;
+  font-size: 13px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
